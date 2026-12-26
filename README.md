@@ -50,14 +50,6 @@
 <h2 align="center">GitHub Insights</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AAKASH-YADAV-CODER&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&border_radius=12" height="170" alt="GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AAKASH-YADAV-CODER&theme=tokyo-night&hide_border=true&area=true" alt="Aakash activity graph" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=AAKASH-YADAV-CODER&theme=tokyonight&hide_border=true&border_radius=12" alt="Aakash GitHub streak" />
 </p>
 
