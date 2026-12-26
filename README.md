@@ -9,11 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AAKASH-YADAV-CODER&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/AAKASH-YADAV-CODER?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3200&pause=1200&center=true&vCenter=true&width=700&lines=Code.+Optimize.+Ship.;Designing+systems+that+scale+reliably.;Building+AI+features+that+work+in+production." alt="Engineering quote animation" />
 </p>
 
