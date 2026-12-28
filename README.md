@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2600&pause=1100&center=true&vCenter=true&width=930&lines=NestJS+%7C+TypeScript+%7C+Redis;Scalable+APIs+and+clean+architecture;AI+features+with+RAG+and+tool-calling;Performance%2C+reliability%2C+and+developer+experience" alt="Typing animation" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&color=87A96B&duration=2600&pause=1100&center=true&vCenter=true&width=930&lines=NestJS+%7C+TypeScript+%7C+Redis;Scalable+APIs+and+clean+architecture;AI+features+with+RAG+and+tool-calling;Performance%2C+reliability%2C+and+developer+experience" alt="Typing animation" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3200&pause=1200&center=true&vCenter=true&width=700&lines=Code.+Optimize.+Ship.;Designing+systems+that+scale+reliably.;Building+AI+features+that+work+in+production." alt="Engineering quote animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&color=6B8F5E&duration=3200&pause=1200&center=true&vCenter=true&width=700&lines=Code.+Optimize.+Ship.;Designing+systems+that+scale+reliably.;Building+AI+features+that+work+in+production." alt="Engineering quote animation" />
 </p>
 
 <h2 align="center">About Me</h2>
