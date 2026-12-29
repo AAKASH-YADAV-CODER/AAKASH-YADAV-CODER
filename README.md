@@ -27,7 +27,7 @@
 - Event-driven backend workflows for scalable and fault-tolerant operations
 - AI-powered product features using RAG, tool-calling, and guardrail-first design
 
-### Current Focus
+### Current Focu
 
 - Improving API throughput and p95 latency across NestJS services
 - Hardening reliability with retries, idempotent flows, and better observability
