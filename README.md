@@ -33,7 +33,7 @@
 - Hardening reliability with retries, idempotent flows, and better observability
 - Increasing AI answer quality with relevance checks and cost-aware design
 - Shipping in small, reviewable increments with measurable production outcomes
-<!-- nothing -->
+
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
