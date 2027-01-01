@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,50:312E81,100:06B6D4&text=Aakash%20Yadav&fontColor=ffffff&fontSize=48&animation=fadeIn&fontAlignY=40&desc=Backend-Focused%20Full-Stack%20Engineer&descAlignY=64&descAlign=50" alt="Aakash header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,50:2F4A36,100:6B8F5E&text=Aakash%20Yadav&fontColor=ffffff&fontSize=48&animation=fadeIn&fontAlignY=40&desc=Backend-Focused%20Full-Stack%20Engineer&descAlignY=64&descAlign=50" alt="Aakash header banner" />
 </p>
 
 <p align="center">
@@ -41,10 +41,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NestJS-Backend%20Architecture-7C3AED?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS badge" />
-  <img src="https://img.shields.io/badge/Redis-Caching%20%26%20Queues-6366F1?style=for-the-badge&logo=redis&logoColor=white" alt="Redis badge" />
-  <img src="https://img.shields.io/badge/TypeScript-Scalable%20Code-3B82F6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript badge" />
-  <img src="https://img.shields.io/badge/AI-RAG%20%26%20Tool%20Calling-06B6D4?style=for-the-badge&logo=openai&logoColor=white" alt="AI badge" />
+  <img src="https://img.shields.io/badge/NestJS-Backend%20Architecture-2F4A36?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS badge" />
+  <img src="https://img.shields.io/badge/Redis-Caching%20%26%20Queues-3D5F44?style=for-the-badge&logo=redis&logoColor=white" alt="Redis badge" />
+  <img src="https://img.shields.io/badge/TypeScript-Scalable%20Code-4A7050?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript badge" />
+  <img src="https://img.shields.io/badge/AI-RAG%20%26%20Tool%20Calling-587E55?style=for-the-badge&logo=openai&logoColor=white" alt="AI badge" />
 </p>
 
 <h2 align="center">GitHub Insights</h2>
@@ -70,5 +70,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:0D1117,50:312E81,100:06B6D4" alt="Footer wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:0D1117,50:2F4A36,100:6B8F5E" alt="Footer wave" />
 </p>
